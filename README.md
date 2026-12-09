@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/opener-banner-1920x640.png" alt="Opener — Hearthline Tools" width="100%"></p>
+<p align="center"><img src="assets.zip/opener-banner-1920x640.png" alt="Opener — Hearthline Tools" width="100%"></p>
 
 # Opener
 
