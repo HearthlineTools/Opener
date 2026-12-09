@@ -1,0 +1,57 @@
+0.9.0 — Public beta candidate
+- Promote tested 0.8.1 baseline; no gameplay, UI behavior, or settings schema changes.
+- Update version metadata, diagnostic build label and public documentation.
+- Supported target: WoW Forever 1.60.1, interface 16001, enUS Rogue.
+- Final install smoke test pending; cast observation is not combat outcome validation.
+
+0.8.1 — Startup hotfix
+- Corrected the glow texture constructor: pass nil for the inherited XML template and 1 for the draw sublevel.
+- Added strict texture constructor validation to the offline regression mock.
+- No changes to saved settings, profiles, tracking, or appearance. Live retest passed (8/8 hotfix checks and 26/26 v0.8.0 checks, user-reported).
+
+0.8.0 — Release preparation and icon-first HUD
+- Tracker defaults on when required events register; Guide remains a static reference and fallback. Mode saved in schema 8. Existing settings migrate.
+- Added transparent Icons skin and optional Warcraft Frame skin; static native gold highlight for current spell, shorter progress bar in Icons skin, optional name and progress displays.
+- Added appearance buttons and explicit mode commands. Existing layouts and scale/opacity retained.
+- Updated onboarding, diagnostic report and documentation. Sequence, compatibility and binding modules unchanged from 0.7.0.
+- Offline mocked regression suite passed with Lua 5.4. In-game QA passed on 0.8.1 after the startup hotfix.
+
+0.7.0 - Feature completion and onboarding
+- Ignore verified poison and sharpening preparation casts before opening, outside combat; keep unknown/unreadable and genuine combat deviations strict.
+- Standard, minimal and vertical HUD layouts, saved per existing HUD settings.
+- Optional minimap shortcut, quick start guide and one-time onboarding.
+- Native spell tooltips in practice/preview only; live HUD remains click-through.
+- Schema 7 migration; profiles, bindings and existing menu movement retained. In-game QA pending.
+
+0.6.0 - Movable windows
+- Settings, guide and diagnostics use dedicated title-bar drag handles.
+- Independent saved positions, screen clamping, combat/hide drag cleanup and /of windowsreset.
+- SavedVariables schema 6; existing HUD settings and opener profiles retained.
+- No changes to the compatibility, sequence or binding modules. In-game QA pending.
+
+0.5.0 - Compact Warcraft interface
+- 224 x 116 standard HUD, 40/32/32 native spell icons, thin gold progress bar, concise text and contextual controls.
+- Native tooltip backdrop and compact settings panel; /of settings and /of open settings, /of guide remains available.
+- Profile, tracking, pooling, appearance, movement, key-label, preview and practice controls.
+- Hide settings and guide on combat start; preserve previous saved settings (schema 5).
+- Sequence, compatibility and binding modules unchanged from v0.4.0.
+- Mocked regression and UI callback tests passed; in-game visual QA pending.
+
+0.3.0 - Adaptive profile prototype
+- Fix false pause from documented Poison Cloud proc (11790).
+- Add standard and shorter Ambush profiles, automatic fallback and saved profile selection.
+- Check main-hand weapon category out of combat; block Ambush without confirmed dagger.
+- Recognize known rank IDs and same-name API overrides resolved outside combat.
+- Allow optional-step skip when a later expected spell matches; required steps remain mandatory.
+- Add event delivery counts, proc/optional/completion counters and pause reason to diagnostics.
+- Preserve manual pooling and opt-in adaptive mode; warn about Poison Cloud and Gouge.
+- Verified offline with mocked APIs; live QA pending.
+0.2.0 - First functional prototype; user reported 25/25 QA tests passed.
+0.1.0 - Technical proof of concept; user reported 16/16 QA tests passed.
+
+0.4.0 - Combat usability prototype
+- Direct stock action-bar spell binding snapshots, manual labels and key visibility toggle.
+- Persistent movable HUD, scale, opacity, progress indicator and defaults.
+- Cast-confirmed pooling default, optional strict manual confirmation and Next button.
+- Binding invalidation on action bar changes; no live resource checks.
+- Three existing profiles and passive proc handling unchanged.
